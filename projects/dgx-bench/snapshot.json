@@ -3,10 +3,10 @@
   "url": "https://mindbreaker81.github.io/projects/dgx-bench/",
   "source_repository": "dgx-bench",
   "source_file": "benchmark/index.html",
-  "source_checkout_commit": "806540b094954559b7e633610d20c01cf654500b",
-  "source_html_sha256": "b1d96118490cf8cee26ac0ad145d9f2bbc8f16eac5d45e4fea7198671d71c895",
-  "public_html_sha256": "4a3e52ece7a6164a370693f78f29e1ebdd0f8df9e78ef754ff3a37e4e23fc7ab",
+  "source_checkout_commit": "29c5d6c361c9463ca5e19cfa20ab08954e1fa64b",
+  "source_html_sha256": "a75c571aa608c21aa3d146a65854b216711823bacf23c9b6c984f764c0fff02d",
+  "public_html_sha256": "2adfc11c3d93c2f50fc4b61319a0a10fbc3401795a75ce37c62501f8936015a4",
   "exporter_sha256": "b0d33e3fceea7634023725bcf78798ecf2608c3756a4b3f8a2449f7628c6df17",
-  "exported_utc": "2026-12-27T07:28:33.501328+00:00",
+  "exported_utc": "2026-12-27T09:23:59.237327+00:00",
   "note": "Instantánea estática del informe revisado; la fecha de los datos figura en el HTML."
 }
